@@ -7,22 +7,32 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: {
-          50: '#f0f9ff',
-          500: '#3b82f6',
-          600: '#2563eb',
-          700: '#1d4ed8',
-          900: '#1e3a8a'
-        },
-        purple: {
-          500: '#8b5cf6',
-          600: '#7c3aed'
-        }
+        'bg': 'hsl(210 30% 95%)',
+        'accent': 'hsl(210 70% 50%)',
+        'primary': 'hsl(210 40% 25%)',
+        'surface': 'hsl(0 0% 100%)',
+        'text-primary': 'hsl(210 25% 15%)',
+        'text-secondary': 'hsl(210 20% 40%)',
+        'dark-bg': '#0F0F23',
+        'dark-surface': '#1A1A3A',
+        'purple-accent': '#6366F1',
+        'blue-accent': '#3B82F6',
       },
-      backgroundImage: {
-        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-        'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-      }
+      borderRadius: {
+        'lg': '12px',
+        'md': '8px',
+        'sm': '4px',
+      },
+      spacing: {
+        'xl': '24px',
+        'lg': '16px',
+        'md': '8px',
+        'sm': '4px',
+      },
+      boxShadow: {
+        'card': '0 4px 12px rgba(0,0,0,0.08)',
+        'dark-card': '0 4px 12px rgba(0,0,0,0.3)',
+      },
     },
   },
   plugins: [],
